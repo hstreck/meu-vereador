@@ -1,0 +1,49 @@
+{
+ "fonte_url": "https://cloudpel.pelotas.rs.gov.br/s/czjzM8i5DNmPF7n (arquivo 'Relatório de execução Emendas municpais 2026.pdf', ligado na página https://transparencia.pelotas.rs.gov.br/emendas/impositivas)",
+ "coletado_em": "2026-12-10T14:40:00Z",
+ "observacao": "6 linhas do relatório de execução das emendas impositivas de 2025 (execução em 2026), versão de novembro de 2026. Lido via Apify (web-fetch), porque cloudpel.pelotas.rs.gov.br está bloqueado na rede do ambiente. O PDF tem 456 emendas, com 20 nomes de vereadores na leitura automática; o objeto foi omitido da amostra. Valores em reais, como no original.",
+ "dados": [
+  {
+   "emenda": "002/2025",
+   "vereador": "Cristiano Wachholz da Silva",
+   "secretaria": "SMS",
+   "valor": "100.000,00",
+   "situacao": "Executada"
+  },
+  {
+   "emenda": "004/2025",
+   "vereador": "Ronaldo Quadrado",
+   "secretaria": "SMS",
+   "valor": "106.910,59",
+   "situacao": "Executada"
+  },
+  {
+   "emenda": "005/2025",
+   "vereador": "Ronaldo Quadrado",
+   "secretaria": "SMS",
+   "valor": "30.000,00",
+   "situacao": "Em execução"
+  },
+  {
+   "emenda": "007/2025",
+   "vereador": "Ronaldo Quadrado",
+   "secretaria": "SMS",
+   "valor": "20.000,00",
+   "situacao": "Arquivada"
+  },
+  {
+   "emenda": "046/2025",
+   "vereador": "Antonio Peixoto",
+   "secretaria": "SMS",
+   "valor": "3.827,21",
+   "situacao": "Em execução"
+  },
+  {
+   "emenda": "130/2025",
+   "vereador": "Marcelo Bagé",
+   "secretaria": "SMS",
+   "valor": "40.000,00",
+   "situacao": "Em execução"
+  }
+ ]
+}
